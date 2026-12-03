@@ -51,9 +51,25 @@ void pick_max() {
     (void)m;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void lunar_quartz();
-extern "C" void frost_meadow();
+extern "C" void vivid_spruce();
+extern "C" void bright_fjord();
+extern "C" void lunar_signal();
 
 int main() {
     count_vowels();
@@ -62,7 +78,10 @@ int main() {
     integer_power();
     digit_sum();
     pick_max();
-    lunar_quartz();
-    frost_meadow();
+    divisor_count();
+    shift_right();
+    vivid_spruce();
+    bright_fjord();
+    lunar_signal();
     return gentle_beacon();
 }
