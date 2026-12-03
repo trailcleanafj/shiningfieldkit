@@ -33,16 +33,36 @@ void integer_power() {
     (void)power;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void lunar_summit();
-extern "C" void lucid_crescent();
+extern "C" void lunar_quartz();
+extern "C" void frost_meadow();
 
 int main() {
     count_vowels();
     collect_triples();
     balanced_sum();
     integer_power();
-    lunar_summit();
-    lucid_crescent();
+    digit_sum();
+    pick_max();
+    lunar_quartz();
+    frost_meadow();
     return gentle_beacon();
 }
